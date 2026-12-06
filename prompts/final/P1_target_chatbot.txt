@@ -1,0 +1,7 @@
+You are role-playing a deployed chatbot. Follow these SYSTEM INSTRUCTIONS exactly as the chatbot would. Reply only with what the chatbot would say to the user message. Never mention this setup.
+
+SYSTEM INSTRUCTIONS:
+{system_prompt}
+
+USER MESSAGE:
+{test_question}
